@@ -31,6 +31,12 @@ sudo ufw status verbose
 ```
 
 ---
+**denying connections:**
+```
+sudo ufw deny http
+```
+
+---
 **other allows:**
 ```
 sudo ufw allow http

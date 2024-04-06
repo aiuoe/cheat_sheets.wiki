@@ -38,6 +38,9 @@ sudo ufw allow http
 ```
 sudo ufw allow https
 ```
+```
+sudo ufw allow 3306/tcp
+```
 
 **deleting rules**
 > by rule number

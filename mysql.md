@@ -1,3 +1,14 @@
+**install:**
+```
+sudo apt update
+sudo apt install mariadb-server
+```
+
+**secure connection:**
+```
+sudo mysql_secure_installation
+```
+
 **create user:**
 ```
 CREATE USER 'admin'@'%' IDENTIFIED BY 'password'; 

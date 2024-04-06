@@ -21,7 +21,7 @@ sudo ufw allow ssh
 sudo ufw enable
 ```
 
-**see rules:**
+**check status and rules:**
 ```
 sudo ufw status verbose
 ```
@@ -37,5 +37,32 @@ sudo ufw allow http
 ```
 ```
 sudo ufw allow https
+```
+
+**deleting rules**
+> by rule number
+```
+sudo ufw status numbered
+```
+```
+sudo ufw delete 2
+```
+> by actual rule
+```
+sudo ufw delete allow http
+```
+```
+sudo ufw delete allow 80
+```
+
+**other commands:**
+```
+sudo ufw disable
+```
+```
+sudo ufw reset
+```
+```
+sudo ufw reload
 ```
 

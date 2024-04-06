@@ -1,4 +1,4 @@
-# Create user in linux with access throught ssh
+### Create user in linux with access throught ssh
 
 1. useradd -m -d /home/rub3n rub3n -s /bin/bash
 2. passwd rub3n

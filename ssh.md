@@ -9,7 +9,7 @@
 **Delete user:**
 - userdel -r user_name
 
-**Allow login with user and password:**
+**Allow login ssh with user and password:**
 1. sudo nano /etc/ssh/sshd_config
 2. PasswordAuthentication yes
 3. sudo systemctl restart ssh

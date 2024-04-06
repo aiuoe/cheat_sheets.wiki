@@ -1,4 +1,4 @@
-# create user
+**create user:**
 ```
 CREATE USER 'admin'@'%' IDENTIFIED BY 'password'; 
 ```
